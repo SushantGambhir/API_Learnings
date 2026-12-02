@@ -49,7 +49,7 @@ Request 2: "Show me my cart"         → Server: "Who are you?? 🤷"
 - `SameSite`: controls cross-site sending (protects from CSRF)
 - `Expires` / `Max-Age`: how long it lives
 
-> 💡 **Key insight, Sushant:** HTTP is still stateless! Cookies just *simulate* memory by making the client carry the context.
+> 💡 **Key insight:** HTTP is still stateless! Cookies just *simulate* memory by making the client carry the context.
 
 ---
 
