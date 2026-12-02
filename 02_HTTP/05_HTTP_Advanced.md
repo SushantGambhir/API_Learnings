@@ -108,7 +108,7 @@ You (Browser) → CDN → Load Balancer → Web Servers → Database
 
 ---
 
-## 🎯 Quick Summary, Sushant!
+## 🎯 Quick Summary
 
 | Concept | One-liner |
 |---|---|
