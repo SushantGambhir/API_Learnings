@@ -1,4 +1,4 @@
-# OAuth 2.0: Detailed Notes
+# OAuth 2.0
 
 > OAuth 2.0 is an **authorization framework** for giving an application limited access to protected resources without sharing the resource owner's password with that application.
 
